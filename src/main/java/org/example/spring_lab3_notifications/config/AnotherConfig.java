@@ -1,0 +1,1 @@
+@Import({AppConfig.class, AnotherConfig.class})
